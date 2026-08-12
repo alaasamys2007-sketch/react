@@ -9,8 +9,7 @@
 .products-continer {
     display: grid;
     grid-template-columns: repeat(4, 200px);
-    justify-content: space-around;
-    gap: 20px;
+
 }
 
 .product-card {
