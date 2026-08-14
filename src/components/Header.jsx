@@ -19,9 +19,10 @@ function Header({ storeName, couter }) {
           </li>
 
           <li>
-            <Link to="/categories">Categories</Link>
+           <Link to="/categories">Categories</Link>
           </li>
         </ul>
+
 
         <Link to="/cart" className="cart-button">
           🛒 Cart ({couter})

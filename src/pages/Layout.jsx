@@ -21,18 +21,25 @@ export default function Layout() {
     });
   }
 
-  function removeFromCart(productId) {
+function removeFromCart(productId) {
   setCart((prevCart) => {
-    const newCart = prevCart.filter(
-      (product) => product.id !== productId
+    const index = prevCart.findIndex(
+      (product) => product.id === productId
     );
+
+    if (index === -1) {
+      return prevCart;
+    }
+
+    const newCart = [...prevCart];
+
+    newCart.splice(index, 1);
 
     localStorage.setItem("cart", JSON.stringify(newCart));
 
     return newCart;
   });
 }
-
   return (
     <>
       <Header

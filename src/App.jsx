@@ -8,6 +8,7 @@ import NotFound from './pages/NotFound'
 import ProductsCategories from './pages/ProductsCategories'
 import ProductDetails from './pages/ProductDetails'
 import Cart from "./pages/Cart";
+import Categories from './pages/Categories'
 
 function App() {
 
@@ -18,6 +19,7 @@ function App() {
         <Route path='/' element={<Home />}   />
         <Route path='/products' element={<Products />} />
         <Route path='/products/:id' element={<ProductDetails />} />
+        <Route path='/categories' element={<Categories />} />
         <Route path='/prodcuts-category/:category' element={<ProductsCategories/>} />
         <Route path="/cart" element={<Cart />} />
         <Route path='*' element={<NotFound />}   />

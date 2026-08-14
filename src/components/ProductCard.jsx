@@ -32,7 +32,7 @@ function ProductCard({
         onClick={() => {
           console.log("BUTTON CLICKED");
            console.log("UserClicked:", UserClicked);
-    console.log("Product:", product);
+          console.log("Product:", product);
            UserClicked(product);
           }}
         className="btn"
